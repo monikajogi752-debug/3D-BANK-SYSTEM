@@ -1,0 +1,6 @@
+{
+  "name": "3D SmartBank",
+  "description": "3D SmartBank – Innovative Online Banking Management System with interactive 3D Vault, 3D Cards, RBAC, OTP 2FA, atomic SQL transactions, and complete Java/JavaFX/SQL prototype source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
